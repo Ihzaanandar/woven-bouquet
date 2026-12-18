@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Woven Bouquet — Generative 3D Voxel Art</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000'/%3E%3Crect x='8' y='8' width='7' height='7' fill='%23f472b6'/%3E%3Crect x='17' y='8' width='7' height='7' fill='%2338bdf8'/%3E%3Crect x='8' y='17' width='7' height='7' fill='%23a855f7'/%3E%3Crect x='17' y='17' width='7' height='7' fill='%23fbcfe8'/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="/assets/index-Cvptu8Er.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-yK2S7VJG.css">
+</head>
+
+<body>
+  <div id="app">
+    <div id="stage-frame">
+      <canvas id="webgl-canvas"></canvas>
+    </div>
+
+    <div id="intro-overlay">
+      <div class="intro-box">
+        <div class="intro-accent" aria-hidden="true"></div>
+        <p class="intro-quote">
+          Hayowww, ni dibuka ada banyak dan berbagai buket bunga, buat nemenin hari hari
+          biar makin tambah good mood. ingat awali pagi dengan good mood nda bole badmood oteyy.
+        </p>
+        <div id="intro-progress-wrap">
+          <div class="loading-bar-track">
+            <div id="loading-bar-fill"></div>
+          </div>
+          <div id="loading-percent">Menyiapkan buket… 0%</div>
+        </div>
+        <button id="btn-enter" class="intro-enter-btn hidden">Gwasss buka</button>
+      </div>
+    </div>
+
+    <div id="ui-layer" class="hidden">
+      <div id="preset-bar" class="glass-bar"></div>
+      <div id="action-bar" class="glass-bar">
+        <button id="btn-reweave" class="pill-btn">Rangkai ulang</button>
+        <button id="btn-autorotate" class="pill-btn active">Putar otomatis: On</button>
+        <button id="btn-save" class="pill-btn">Simpan gambar</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
